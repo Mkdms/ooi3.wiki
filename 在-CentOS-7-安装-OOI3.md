@@ -37,7 +37,7 @@ vim /etc/supervisord.d/ooi.ini
 
 command=/srv/ooi3/bin/python3.4 /srv/ooi3/ooi.py
 
-environment=OOI_SECRET_KEY="自行生成32位数字字母组合的密钥"
+environment=OOI_SECRET_KEY="需要自行生成32位数字字母组合的密钥"
 
 directory=/srv/ooi3
 
@@ -48,7 +48,7 @@ autorestart=true
 user=root
 ```
 **保存退出**
-#### 注：OOI_SECRET_KEY 为自行生成32位数字字母组合可 Google 随机密码生成
+#### 注：OOI_SECRET_KEY 需要自行生成32位数字字母组合可 Google 随机密码生成
 [不会使用 Vim 命令的同学可以点我](http://www.cnblogs.com/softwaretesting/archive/2011/07/12/2104435.html)
 
 **2.6 安装 Openssl-Devel**
