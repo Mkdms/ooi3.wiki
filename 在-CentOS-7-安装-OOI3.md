@@ -14,7 +14,6 @@ yum update
 **2.2 执行安装开发工具**
 ```
 yum groupinstall "Development Tools" "Development Libraries"
-
 ```
 **2.3 执行安装 Readline-devel**
 ```
