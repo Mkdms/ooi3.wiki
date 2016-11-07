@@ -2,12 +2,12 @@
 
 > CentOS 7
 ### 前言
-> 1. 此WIKI是CentOS 7 下搭建 OOI 3 教程,请勿混淆！
+> 1. 此WIKI是 CentOS 7 下搭建 OOI 3 教程,请勿混淆！
 > 1. 必须是日本的VPS或者是服务器.
-> 1. 最好是重装一次Centos 7.
-> 1. 在原有教程的基础上，修改,细分.让教程更完整一些.dalao请忽略本教程.
+> 1. 最好是重装一次 Centos 7.
+> 1. 此教程将在原有教程的基础上，修改,细分.让教程更完整一些.dalao请忽略本教程.
 
-### 2. 在CentOS 7上安装 OOI3 步骤
+### 2. 在CentOS 7 上安装 OOI3 步骤
 **2.1 检查更新**
 ```
 yum update
@@ -49,7 +49,7 @@ autorestart=true
 user=root
 ```
 **保存退出**
-#### 注：OOI_SECRET_KEY 需要自行生成32位数字字母组合可 Google 随机密码生成
+#### 注： OOI_SECRET_KEY 需要自行生成32位数字字母组合，可 Google 随机密码生成
 [不会使用 Vim 命令的同学可以点我](http://www.cnblogs.com/softwaretesting/archive/2011/07/12/2104435.html)
 
 **2.6 安装 Openssl-Devel**
@@ -88,7 +88,7 @@ cd /
 ```
 
 ### 3. OOI 3 需要 Libffi-Devel 所以你需要添加第三方源码.
-- **具体添加教程移步Tuna**
+- **具体添加教程移步 Tuna**
 - [**RepoForge (原RpmForge) 镜像使用帮助**](https://mirrors.tuna.tsinghua.edu.cn/help/repoforge/)
 
 **3.1 添加完也执行完 Sudo yum makecache 后执行以下代码**
@@ -121,7 +121,7 @@ pip install -U pip setuptools
 
 pip install -r requirements.txt
 ```
-### 4. 安装Nginx与配置
+### 4. 安装 Nginx 与配置
 **4.1 建立 OOI3 Nginx 的配置文件**
 
 ```
