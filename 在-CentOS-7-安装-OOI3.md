@@ -28,7 +28,7 @@ yum install python-setuptools && easy_install pip
 ```
 yum install supervisor
 ```
-**2.5.1 编辑ooi.ini文件**
+**2.5.1 编辑 OOI.ini 文件**
 ```
 vim /etc/supervisord.d/ooi.ini 
 ```
@@ -58,13 +58,13 @@ user=root
 yum -y install openssl-devel
 ```
 
-**2.7 进入Opt目录**
+**2.7 进入 Opt 目录**
 
 ```
 cd /opt
 ```
 
-**2.7.1 下载Python-3.4.3**
+**2.7.1 下载 Python-3.4.3**
 
 ```
 wget https://www.python.org/ftp/python/3.4.3/Python-3.4.3.tgz
@@ -91,7 +91,7 @@ cd /
 - **具体添加教程移步Tuna**
 - [**RepoForge (原RpmForge) 镜像使用帮助**](https://mirrors.tuna.tsinghua.edu.cn/help/repoforge/)
 
-**3.1 添加完也执行完sudo yum makecache后执行以下代码**
+**3.1 添加完也执行完 Sudo yum makecache 后执行以下代码**
 ```
 yum install libffi-devel
 ```
@@ -122,7 +122,7 @@ pip install -U pip setuptools
 pip install -r requirements.txt
 ```
 ### 4. 安装Nginx与配置
-**4.1 建立nginx的配置文件**
+**4.1 建立 OOI3 Nginx 的配置文件**
 
 ```
 vim /etc/nginx/conf.d/ooi3.conf
@@ -194,7 +194,7 @@ service nginx restart
 service Supervisord restart
 ```
 
-**4.6 如果还无法访问，则需配置一下Linux的防火墙。**
+**4.6 如果还无法访问，则需配置一下 Linux 的防火墙。**
 
 ```
 iptables -I INPUT 5 -i eth0 -p tcp --dport 80 -m state --state NEW,ESTABLISHED -j ACCEPT
