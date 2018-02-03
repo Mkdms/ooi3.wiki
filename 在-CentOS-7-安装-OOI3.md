@@ -122,7 +122,8 @@ pip install -U pip setuptools
 pip install -r requirements.txt
 ```
 ###安装 Nginx 与配置
-** 建立 OOI3 Nginx 的配置文件 **
+
+**建立 OOI3 Nginx 的配置文件**
 
 ```
 vim /etc/nginx/conf.d/ooi3.conf
