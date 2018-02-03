@@ -219,4 +219,3 @@ service iptables save
 Centos 7 的开机自启方式是 Systemctl enable 服务名
 启动使用 Systemctl Start/Restart/Stop 服务名
 或者Service 服务名 Start/Restart/Reload/Stop
-``
